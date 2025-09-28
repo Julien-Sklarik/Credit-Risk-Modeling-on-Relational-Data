@@ -1,0 +1,6 @@
+data_dir: ${DATA_DIR}
+n_scout: 50000
+random_state: 0
+n_splits: 5
+class_weight: balanced
+model_kind: hgb
