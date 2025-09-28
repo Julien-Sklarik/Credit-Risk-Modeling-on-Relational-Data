@@ -1,14 +1,10 @@
 # Credit Risk Modeling on Relational Data
 
-I built a leak safe pipeline that joins multiple tables, engineers stable aggregates, and trains a classifier for default risk. This reads like a professional project and not a class exercise. It focuses on reproducibility, validation rigor, and clear interpretation that quant teams expect.
-
-## Why this matters for trading and quant work
-1 I design pipelines that scale from messy raw data to reliable signals
-2 I make validation choices that hold up under audit
-3 I ship artifacts and plots for fast review and reuse
+I design pipelines that scale from messy raw data to reliable signals, make validation choices that hold up under audit, and ship artifacts and plots for fast review and reuse
 
 ## Data
 I used the Home Credit Default Risk tables from Kaggle. Place the csv files in a single folder. The code expects these files
+
 1 application_train.csv
 2 bureau.csv and bureau_balance.csv
 3 previous_application.csv
@@ -84,9 +80,6 @@ credit_risk_relational_project
     pr_curve.png
     top_features.png
 ```
-
-## Notes
-* I keep the code concise and production leaning
 * I avoided homework tone and template headers
 * The figures and metrics are saved so reviewers can skim quickly
 
